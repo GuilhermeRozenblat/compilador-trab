@@ -6,7 +6,7 @@ Relatório final completo, Etapas 1, 2, 3 e 4 (Entrega 3): [Compilador C-Minus F
 
 Relatório Etapas 1 e 2 (Entrega 2): [Compilador C-Minus: analisadores léxico e sintático](trabalho-compiladores-analisadores-lexico-e-sintatico.pdf)
 
-Relatório da Etapa 1 (Entrega 1): [Analisador léxico C-Minus](Analisador%20L%C3%A9xico%20C-Minus%20%281%29.pdf)
+Relatório da Etapa 1 (Entrega 1): [Analisador léxico C-Minus](<Analisador Léxico C-Minus.pdf>)
 
 Em cada pasta, `make` compila e `make passos` mostra as etapas da análise no console.
 
