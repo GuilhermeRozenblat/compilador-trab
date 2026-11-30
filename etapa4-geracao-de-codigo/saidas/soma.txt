@@ -1,0 +1,19 @@
+Codigo valido
+
+Arvore sintatica:
+Funcao: main (void)
+  Bloco
+    Variavel: a (int)
+    Variavel: b (int)
+    Atribuicao
+      Id: a
+      Chamada: input
+    Atribuicao
+      Id: b
+      Chamada: input
+    Chamada: output
+      Op: +
+        Id: a
+        Id: b
+
+Codigo MIPS gravado em saidas/soma.mips.txt

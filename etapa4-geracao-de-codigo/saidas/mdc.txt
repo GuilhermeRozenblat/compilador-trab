@@ -1,0 +1,38 @@
+Codigo valido
+
+Arvore sintatica:
+Funcao: main (void)
+  Bloco
+    Variavel: a (int)
+    Variavel: b (int)
+    Variavel: r (int)
+    Atribuicao
+      Id: a
+      Chamada: input
+    Atribuicao
+      Id: b
+      Chamada: input
+    Enquanto
+      Op: !=
+        Id: b
+        Num: 0
+      Bloco
+        Atribuicao
+          Id: r
+          Op: -
+            Id: a
+            Op: *
+              Op: /
+                Id: a
+                Id: b
+              Id: b
+        Atribuicao
+          Id: a
+          Id: b
+        Atribuicao
+          Id: b
+          Id: r
+    Chamada: output
+      Id: a
+
+Codigo MIPS gravado em saidas/mdc.mips.txt

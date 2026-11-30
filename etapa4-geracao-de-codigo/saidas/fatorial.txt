@@ -1,0 +1,32 @@
+Codigo valido
+
+Arvore sintatica:
+Funcao: main (void)
+  Bloco
+    Variavel: n (int)
+    Variavel: f (int)
+    Atribuicao
+      Id: n
+      Chamada: input
+    Atribuicao
+      Id: f
+      Num: 1
+    Enquanto
+      Op: >
+        Id: n
+        Num: 1
+      Bloco
+        Atribuicao
+          Id: f
+          Op: *
+            Id: f
+            Id: n
+        Atribuicao
+          Id: n
+          Op: -
+            Id: n
+            Num: 1
+    Chamada: output
+      Id: f
+
+Codigo MIPS gravado em saidas/fatorial.mips.txt

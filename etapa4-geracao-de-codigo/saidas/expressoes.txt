@@ -1,0 +1,92 @@
+Codigo valido
+
+Arvore sintatica:
+Variavel: g (int)
+Funcao: main (void)
+  Bloco
+    Variavel: a (int)
+    Variavel: b (int)
+    Atribuicao
+      Id: a
+      Atribuicao
+        Id: b
+        Num: 3
+    Atribuicao
+      Id: g
+      Op: +
+        Num: 2
+        Op: *
+          Num: 3
+          Num: 4
+    Chamada: output
+      Id: g
+    Chamada: output
+      Op: *
+        Op: +
+          Num: 2
+          Num: 3
+        Num: 4
+    Chamada: output
+      Op: /
+        Num: 7
+        Num: 2
+    Chamada: output
+      Op: -
+        Op: -
+          Num: 10
+          Num: 4
+        Num: 3
+    Chamada: output
+      Op: +
+        Id: a
+        Id: b
+    Chamada: output
+      Op: <
+        Id: a
+        Num: 5
+    Chamada: output
+      Op: <=
+        Id: a
+        Num: 2
+    Chamada: output
+      Op: >
+        Id: a
+        Num: 5
+    Chamada: output
+      Op: >=
+        Id: a
+        Num: 3
+    Chamada: output
+      Op: ==
+        Id: a
+        Id: b
+    Chamada: output
+      Op: !=
+        Id: a
+        Id: b
+    Chamada: output
+      Op: +
+        Num: 1
+        Op: +
+          Num: 2
+          Op: +
+            Num: 3
+            Op: +
+              Num: 4
+              Op: +
+                Num: 5
+                Op: +
+                  Num: 6
+                  Op: +
+                    Num: 7
+                    Op: +
+                      Num: 8
+                      Op: +
+                        Num: 9
+                        Op: +
+                          Num: 10
+                          Op: +
+                            Num: 11
+                            Num: 12
+
+Codigo MIPS gravado em saidas/expressoes.mips.txt
