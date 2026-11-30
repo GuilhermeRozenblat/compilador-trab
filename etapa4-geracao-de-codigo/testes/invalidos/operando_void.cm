@@ -1,0 +1,8 @@
+void nada(void)
+{ return;
+}
+
+void main(void)
+{ int x;
+  x = nada() + 1;
+}

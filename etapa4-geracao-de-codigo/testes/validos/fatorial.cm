@@ -1,0 +1,12 @@
+/* fatorial com while */
+
+void main(void)
+{ int n; int f;
+  n = input();
+  f = 1;
+  while (n > 1)
+  { f = f * n;
+    n = n - 1;
+  }
+  output(f);
+}

@@ -1,0 +1,13 @@
+/* maximo divisor comum pelo algoritmo de Euclides */
+
+void main(void)
+{ int a; int b; int r;
+  a = input();
+  b = input();
+  while (b != 0)
+  { r = a - a / b * b;
+    a = b;
+    b = r;
+  }
+  output(a);
+}

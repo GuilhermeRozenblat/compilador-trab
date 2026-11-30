@@ -1,0 +1,7 @@
+void nada(void)
+{ return;
+}
+
+void main(void)
+{ if (nada()) output(1);
+}
