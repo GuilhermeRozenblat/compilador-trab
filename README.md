@@ -2,11 +2,11 @@
 
 Integrantes: Guilherme Rozenblat e Leonardo Valladares
 
-Relatório final completo, Etapas 1, 2, 3 e 4: [Compilador C-Minus Final](trabalho-compiladores-compilador-c-minus.pdf)
+Relatório final completo, Etapas 1, 2, 3 e 4 (Entrega 3): [Compilador C-Minus Final](trabalho-compiladores-compilador-c-minus.pdf)
 
-Relatório Etapas 1 e 2 (Antigo): [Compilador C-Minus: analisadores léxico e sintático](trabalho-compiladores-analisadores-lexico-e-sintatico.pdf)
+Relatório Etapas 1 e 2 (Entrega 2): [Compilador C-Minus: analisadores léxico e sintático](trabalho-compiladores-analisadores-lexico-e-sintatico.pdf)
 
-Relatório da Etapa 1 (Antigo): [Analisador léxico C-Minus](Analisador%20L%C3%A9xico%20C-Minus%20%281%29.pdf)
+Relatório da Etapa 1 (Entrega 1): [Analisador léxico C-Minus](Analisador%20L%C3%A9xico%20C-Minus%20%281%29.pdf)
 
 Em cada pasta, `make` compila e `make passos` mostra as etapas da análise no console.
 
